@@ -34,3 +34,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local secrets and generated dependencies (all subdirectories)
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.next/
